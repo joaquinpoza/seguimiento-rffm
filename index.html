@@ -2012,6 +2012,137 @@
       }).join("");
     }
 
+    window.openStandingsTeamModal = function(idx) {
+      const t = currentTeam();
+      const ac = accentClasses(t);
+      const r = t.standings[idx];
+      if (!r) return;
+
+      const targetName = r.nombre.trim().toUpperCase();
+      const posByTeam = {};
+      t.standings.forEach(s => { posByTeam[s.nombre.trim().toUpperCase()] = s.pos; });
+
+      const all = (t.allMatches || []).filter(m =>
+        m.l.trim().toUpperCase() === targetName || m.v.trim().toUpperCase() === targetName
+      );
+      const played = all.filter(m => m.gl !== null && m.gv !== null).sort((a, b) => b.j - a.j);
+      const upcoming = all.filter(m => m.gl === null || m.gv === null).sort((a, b) => a.j - b.j);
+
+      const dg = r.gf - r.gc;
+      const dgStr = dg > 0 ? `+${dg}` : `${dg}`;
+
+      document.getElementById("modal-player-header").innerHTML = `
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl border flex items-center justify-center text-lg font-extrabold tabular-nums ${r.is_target ? ac.badge : "bg-[var(--content)] border-[var(--border)] text-[var(--foreground)]"}">
+            ${r.pos}º
+          </div>
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <h3 class="text-lg font-bold">${shortTeam(r.nombre)}</h3>
+              ${r.is_target ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold border ${ac.badge}">Nuestro equipo</span>` : ""}
+              ${renderFormBadges(r.racha)}
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">
+              ${r.nombre} · <strong>${r.pts} pts</strong> · ${r.pj} PJ (${r.pg}G-${r.pe}E-${r.pp}P) · ${r.gf}:${r.gc} (DG ${dgStr})
+            </p>
+          </div>
+        </div>
+      `;
+
+      const playedHtml = played.length === 0
+        ? `<p class="text-xs text-[var(--muted-foreground)] p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">Sin partidos disputados aún.</p>`
+        : played.map(m => {
+            const isLoc = m.l.trim().toUpperCase() === targetName;
+            const rivalName = isLoc ? m.v : m.l;
+            const rivalPos = posByTeam[rivalName.trim().toUpperCase()];
+            const gf = isLoc ? m.gl : m.gv;
+            const gc = isLoc ? m.gv : m.gl;
+            const res = gf > gc ? "V" : (gf === gc ? "E" : "D");
+            const st = resultStyle(res);
+            return `
+              <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-[var(--content)] border border-[var(--border)]">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="px-2 py-0.5 rounded text-xs font-bold ${st.bg} ${st.text} tabular-nums shrink-0">J${m.j}</span>
+                  <div class="min-w-0">
+                    <div class="text-xs font-semibold truncate">
+                      ${isLoc ? "vs" : "@"} ${shortTeam(rivalName)}
+                      ${rivalPos ? `<span class="text-[10px] font-normal text-[var(--muted-foreground)]">(${rivalPos}º)</span>` : ""}
+                    </div>
+                    <div class="text-[11px] text-[var(--muted-foreground)]">${m.f || "—"}</div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  <span class="px-2 py-0.5 rounded-md text-xs font-extrabold tabular-nums ${st.bg} ${st.text}">${m.gl}-${m.gv}</span>
+                  ${m.a ? `<a href="https://www.rffm.es/acta-partido/${m.a}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-sky-700 dark:text-sky-400 hover:underline">Acta ↗</a>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("");
+
+      const upcomingHtml = upcoming.length === 0
+        ? `<p class="text-xs text-[var(--muted-foreground)] p-3 rounded-xl bg-[var(--content)] border border-[var(--border)]">Temporada finalizada.</p>`
+        : upcoming.map((m, i) => {
+            const isLoc = m.l.trim().toUpperCase() === targetName;
+            const rivalName = isLoc ? m.v : m.l;
+            const rivalPos = posByTeam[rivalName.trim().toUpperCase()];
+            const isNext = i === 0;
+            const posBadgeCls = rivalPos && rivalPos <= 4
+              ? "bg-rose-500/15 text-rose-700 dark:text-rose-400 border-rose-500/30"
+              : (rivalPos && rivalPos >= 13
+                ? "bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30"
+                : "bg-[var(--card)] text-[var(--muted-foreground)] border-[var(--border)]");
+            return `
+              <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-[var(--content)] border ${isNext ? "border-[var(--primary)] ring-1 ring-[var(--primary)]/40" : "border-[var(--border)]"}">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="px-2 py-0.5 rounded text-xs font-bold ${isNext ? "bg-sky-500/20 text-sky-700 dark:text-sky-400" : "bg-[var(--card)] text-[var(--muted-foreground)] border border-[var(--border)]"} tabular-nums shrink-0">J${m.j}</span>
+                  <div class="min-w-0">
+                    <div class="text-xs font-semibold truncate">
+                      ${isLoc ? "🏠 vs" : "✈️ @"} ${shortTeam(rivalName)}
+                    </div>
+                    <div class="text-[11px] text-[var(--muted-foreground)] truncate">${m.f || "Por confirmar"}${m.h ? ` · ${m.h}` : ""}</div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  ${rivalPos ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold border ${posBadgeCls} tabular-nums">${rivalPos}º</span>` : ""}
+                </div>
+              </div>
+            `;
+          }).join("");
+
+      document.getElementById("modal-player-body").innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="space-y-2">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] flex items-center justify-between">
+              <span>⚽ Partidos Jugados (${played.length})</span>
+              <span class="text-[10px] font-normal">Más reciente primero</span>
+            </h4>
+            <div class="space-y-1.5 max-h-[55vh] overflow-y-auto pr-1">
+              ${playedHtml}
+            </div>
+          </div>
+          <div class="space-y-2">
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)] flex items-center justify-between">
+              <span>📅 Siguiente Calendario (${upcoming.length})</span>
+              <span class="text-[10px] font-normal">Posición actual del rival</span>
+            </h4>
+            <div class="space-y-1.5 max-h-[55vh] overflow-y-auto pr-1">
+              ${upcomingHtml}
+            </div>
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById("player-modal");
+      const panel = document.getElementById("player-modal-panel");
+      panel.className = "rounded-2xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-[var(--border)]";
+      const fg = getComputedStyle(document.body).color.match(/\d+/g);
+      const isDarkText = fg && (0.299 * +fg[0] + 0.587 * +fg[1] + 0.114 * +fg[2]) < 128;
+      const isLight = document.documentElement.classList.contains("light") || isDarkText;
+      panel.style.backgroundColor = isLight ? "#ffffff" : "#18181b";
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    };
+
     // --- Player Modal ---
     window.openPlayerModal = function(playerId) {
       const t = currentTeam();
