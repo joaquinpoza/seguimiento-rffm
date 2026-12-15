@@ -1,0 +1,15 @@
+# Versión privada con seguimiento individual de minutos (NUNCA se sube a GitHub)
+seguimiento_rffm.html
+periso_superliga_infantil.html
+data/pablo_private.json
+
+# Archivos locales / sistema
+.DS_Store
+__pycache__/
+*.pyc
+skills/
+LEEME.md
+data/fetch_periso.py
+data/periso_data.json
+data/periso_clean.json
+data/adarve_clean.json
