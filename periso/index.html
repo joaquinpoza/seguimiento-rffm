@@ -368,7 +368,7 @@
       "20296243": "POR",
       "10913319": "MP",
       "11216772": "MC",
-      "11888218": "MCD",
+      "11888218": "DFC (CI)",
       "13340041": "DC",
       "16066932": "LI",
       "11217385": "MCD",
@@ -437,7 +437,8 @@
       "10913319": "Dege",
       "19368086": "Enzo",
       "11888218": "Miguel Díaz",
-      "13329490": "Gago"
+      "13329490": "Gago",
+      "10341283": "Steve"
     };
 
     function getPitchName(teamKey, p) {
@@ -509,6 +510,7 @@
         if (jornada && PERISO_MATCH_POS[jornada] && PERISO_MATCH_POS[jornada][id]) {
           return PERISO_MATCH_POS[jornada][id];
         }
+        if (jornada && jornada <= 6 && id === "11888218") return "MCD";
         if (PERISO_POS[id]) return PERISO_POS[id];
       }
       if (teamKey === "adarve" && ADARVE_POS[id]) return ADARVE_POS[id];
