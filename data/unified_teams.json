@@ -10,7 +10,7 @@
     "competition": "SUPERLIGA INFANTIL",
     "group": "Grupo Único",
     "season": "2026-2027",
-    "currentRound": 12,
+    "currentRound": 13,
     "played": [
       {
         "jornada": 1,
@@ -2043,9 +2043,7 @@
         ],
         "goles_rival": [],
         "tarjetas_equipo": []
-      }
-    ],
-    "upcoming": [
+      },
       {
         "jornada": 12,
         "codacta": "5569933",
@@ -2054,8 +2052,192 @@
         "campo": "VICALVARADA (HA)",
         "is_local": true,
         "local": "PERISO CLUB DE FUTBOL 'A'",
-        "visitante": "C.F. TRIVAL VALDERAS ALCORCON 'A'"
-      },
+        "visitante": "C.F. TRIVAL VALDERAS ALCORCON 'A'",
+        "goles_local": 2,
+        "goles_visitante": 2,
+        "resultado": "E",
+        "esquema": "1-4-3-3",
+        "entrenador": "HURTADO REAL, JESÚS",
+        "arbitro": "PRADES BAILON, JONATAN",
+        "titulares": [
+          {
+            "id": "13631067",
+            "dorsal": "1",
+            "nombre": "OKUNROBO, DENIS",
+            "capitan": false,
+            "portero": true
+          },
+          {
+            "id": "10341283",
+            "dorsal": "3",
+            "nombre": "JARAMILLO TOLEDO, STEVE DAREK",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "11740172",
+            "dorsal": "7",
+            "nombre": "QUIROZ ESTRADA, DANNY EZEQUIEL",
+            "capitan": true,
+            "portero": false
+          },
+          {
+            "id": "11875694",
+            "dorsal": "8",
+            "nombre": "POZA HERRERO, PABLO",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "14514017",
+            "dorsal": "9",
+            "nombre": "GRANADO NIETO, ADRIAN",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "19446207",
+            "dorsal": "10",
+            "nombre": "AGUERO IGLESIAS, ESTEBAN",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "11888218",
+            "dorsal": "16",
+            "nombre": "DIAZ PRIETO, MIGUEL",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "11217385",
+            "dorsal": "19",
+            "nombre": "BERNAL PLAZA, YAGO",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "26990622",
+            "dorsal": "21",
+            "nombre": "FARESS, BILAL",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "19368086",
+            "dorsal": "24",
+            "nombre": "MARIN, ENZO",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "12545174",
+            "dorsal": "30",
+            "nombre": "NOGUERA SALAZAR, MANUEL",
+            "capitan": false,
+            "portero": false
+          }
+        ],
+        "suplentes": [
+          {
+            "id": "11398952",
+            "dorsal": "6",
+            "nombre": "ZAPATA NAVARRO, MIGUEL",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "13340041",
+            "dorsal": "11",
+            "nombre": "IDEMILI OKWUISE, OSBORNE OBINWANNE",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "12118550",
+            "dorsal": "13",
+            "nombre": "ALONSO ALEJANDRE, DANIEL",
+            "capitan": false,
+            "portero": true
+          },
+          {
+            "id": "11216772",
+            "dorsal": "15",
+            "nombre": "RODRIGUEZ ABLANQUE, RUBEN",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "16066932",
+            "dorsal": "18",
+            "nombre": "PEREZ CARDABA, MIGUEL",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "13326669",
+            "dorsal": "20",
+            "nombre": "SECAIRA OLMEDO, ANGHELO PAUL",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "11648308",
+            "dorsal": "22",
+            "nombre": "YEBRA PIÑERO, ASIER",
+            "capitan": false,
+            "portero": false
+          }
+        ],
+        "goles_equipo": [
+          {
+            "id": "14514017",
+            "nombre": "GRANADO NIETO, ADRIAN",
+            "minuto": "48",
+            "tipo": "100"
+          },
+          {
+            "id": "11648308",
+            "nombre": "YEBRA PIÑERO, ASIER",
+            "minuto": "63",
+            "tipo": "100"
+          }
+        ],
+        "goles_rival": [
+          {
+            "nombre": "CENTENO HORCAJO, ADRIAN",
+            "minuto": "13",
+            "tipo": "100"
+          },
+          {
+            "nombre": "VIZNER ARIZA, JOSE",
+            "minuto": "63",
+            "tipo": "100"
+          }
+        ],
+        "tarjetas_equipo": [
+          {
+            "id": "14514017",
+            "nombre": "GRANADO NIETO, ADRIAN",
+            "minuto": "55",
+            "tipo": "amarilla"
+          },
+          {
+            "id": "11523525",
+            "nombre": "HURTADO REAL, JESÚS",
+            "minuto": "65",
+            "tipo": "amarilla"
+          },
+          {
+            "id": "26990622",
+            "nombre": "FARESS, BILAL",
+            "minuto": "69",
+            "tipo": "amarilla"
+          }
+        ]
+      }
+    ],
+    "upcoming": [
       {
         "jornada": 13,
         "codacta": "5569940",
@@ -2241,35 +2423,35 @@
       {
         "pos": 1,
         "nombre": "REAL MADRID C.F. 'A'",
-        "pts": 36,
-        "pj": 12,
+        "pts": 37,
+        "pj": 13,
         "pg": 12,
-        "pe": 0,
+        "pe": 1,
         "pp": 0,
-        "gf": 71,
-        "gc": 2,
+        "gf": 72,
+        "gc": 3,
         "is_target": false,
         "racha": [
           "G",
           "G",
           "G",
-          "G",
+          "E",
           "G"
         ]
       },
       {
         "pos": 2,
         "nombre": "CLUB ATLETICO DE MADRID S.A.D. 'A'",
-        "pts": 34,
-        "pj": 12,
-        "pg": 11,
+        "pts": 37,
+        "pj": 13,
+        "pg": 12,
         "pe": 1,
         "pp": 0,
-        "gf": 52,
+        "gf": 58,
         "gc": 3,
         "is_target": false,
         "racha": [
-          "E",
+          "G",
           "G",
           "G",
           "G",
@@ -2279,20 +2461,20 @@
       {
         "pos": 3,
         "nombre": "RAYO VALLECANO DE MADRID S.A.D. 'A'",
-        "pts": 31,
-        "pj": 11,
+        "pts": 32,
+        "pj": 12,
         "pg": 10,
-        "pe": 1,
+        "pe": 2,
         "pp": 0,
-        "gf": 41,
-        "gc": 6,
+        "gf": 42,
+        "gc": 7,
         "is_target": false,
         "racha": [
           "G",
           "G",
           "G",
           "G",
-          "G"
+          "E"
         ]
       },
       {
@@ -2317,74 +2499,74 @@
       {
         "pos": 5,
         "nombre": "GETAFE C.F. S.A.D. 'A'",
-        "pts": 22,
-        "pj": 11,
+        "pts": 23,
+        "pj": 12,
         "pg": 7,
-        "pe": 1,
+        "pe": 2,
         "pp": 3,
-        "gf": 28,
-        "gc": 14,
+        "gf": 29,
+        "gc": 15,
         "is_target": false,
         "racha": [
           "G",
-          "G",
           "P",
           "G",
-          "G"
+          "G",
+          "E"
         ]
       },
       {
         "pos": 6,
         "nombre": "A.D. TORREJON C.F. 'A'",
-        "pts": 19,
-        "pj": 12,
+        "pts": 20,
+        "pj": 13,
         "pg": 6,
-        "pe": 1,
+        "pe": 2,
         "pp": 5,
-        "gf": 21,
-        "gc": 21,
+        "gf": 22,
+        "gc": 22,
         "is_target": false,
         "racha": [
-          "G",
           "P",
           "G",
           "G",
+          "E",
           "P"
         ]
       },
       {
         "pos": 7,
-        "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'A'",
+        "nombre": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'A'",
         "pts": 17,
-        "pj": 11,
+        "pj": 12,
         "pg": 5,
         "pe": 2,
-        "pp": 4,
-        "gf": 18,
-        "gc": 20,
+        "pp": 5,
+        "gf": 19,
+        "gc": 14,
         "is_target": false,
         "racha": [
           "G",
-          "E",
-          "E",
           "P",
-          "P"
+          "P",
+          "P",
+          "G"
         ]
       },
       {
         "pos": 8,
-        "nombre": "SAD COLEGIO MIRAMADRID - PARACUELLOS 'A'",
-        "pts": 14,
-        "pj": 11,
-        "pg": 4,
+        "nombre": "RAYO CIUDAD ALCOBENDAS C.F. 'A'",
+        "pts": 17,
+        "pj": 12,
+        "pg": 5,
         "pe": 2,
         "pp": 5,
-        "gf": 17,
-        "gc": 14,
+        "gf": 18,
+        "gc": 22,
         "is_target": false,
         "racha": [
           "E",
-          "G",
+          "E",
           "P",
           "P",
           "P"
@@ -2431,75 +2613,75 @@
       {
         "pos": 11,
         "nombre": "C.F. TRIVAL VALDERAS ALCORCON 'A'",
-        "pts": 10,
-        "pj": 11,
+        "pts": 11,
+        "pj": 12,
         "pg": 3,
-        "pe": 1,
+        "pe": 2,
         "pp": 7,
-        "gf": 12,
-        "gc": 27,
+        "gf": 14,
+        "gc": 29,
         "is_target": false,
         "racha": [
           "G",
-          "G",
           "P",
           "P",
-          "P"
+          "P",
+          "E"
         ]
       },
       {
         "pos": 12,
         "nombre": "PERISO CLUB DE FUTBOL 'A'",
-        "pts": 9,
-        "pj": 11,
+        "pts": 10,
+        "pj": 12,
         "pg": 2,
-        "pe": 3,
+        "pe": 4,
         "pp": 6,
-        "gf": 13,
-        "gc": 30,
+        "gf": 15,
+        "gc": 32,
         "is_target": true,
         "racha": [
           "P",
-          "P",
           "G",
           "E",
-          "G"
+          "G",
+          "E"
         ]
       },
       {
         "pos": 13,
-        "nombre": "A.D. UNION ADARVE 'A'",
+        "nombre": "REAL C.D. CARABANCHEL 'A'",
         "pts": 9,
         "pj": 12,
         "pg": 2,
         "pe": 3,
         "pp": 7,
-        "gf": 8,
-        "gc": 31,
+        "gf": 11,
+        "gc": 35,
         "is_target": false,
         "racha": [
           "P",
+          "E",
           "P",
-          "G",
-          "G",
-          "P"
+          "P",
+          "G"
         ]
       },
       {
         "pos": 14,
-        "nombre": "REAL C.D. CARABANCHEL 'A'",
-        "pts": 6,
-        "pj": 11,
-        "pg": 1,
+        "nombre": "A.D. UNION ADARVE 'A'",
+        "pts": 9,
+        "pj": 13,
+        "pg": 2,
         "pe": 3,
-        "pp": 7,
-        "gf": 8,
+        "pp": 8,
+        "gf": 9,
         "gc": 34,
         "is_target": false,
         "racha": [
           "P",
-          "P",
-          "E",
+          "G",
+          "G",
           "P",
           "P"
         ]
@@ -2508,17 +2690,17 @@
         "pos": 15,
         "nombre": "R.S.D. ALCALA S.A.D. 'A'",
         "pts": 4,
-        "pj": 11,
+        "pj": 12,
         "pg": 1,
         "pe": 1,
-        "pp": 9,
+        "pp": 10,
         "gf": 15,
-        "gc": 38,
+        "gc": 44,
         "is_target": false,
         "racha": [
-          "G",
           "P",
           "E",
+          "P",
           "P",
           "P"
         ]
@@ -3563,8 +3745,8 @@
         "c": "VICALVARADA (HA)",
         "l": "PERISO CLUB DE FUTBOL 'A'",
         "v": "C.F. TRIVAL VALDERAS ALCORCON 'A'",
-        "gl": null,
-        "gv": null,
+        "gl": 2,
+        "gv": 2,
         "a": "5569933"
       },
       {
@@ -6541,7 +6723,7 @@
     "competition": "PREFERENTE FEMENINO CADETE",
     "group": "Grupo 1",
     "season": "2026-2027",
-    "currentRound": 12,
+    "currentRound": 13,
     "played": [
       {
         "jornada": 1,
@@ -8576,9 +8758,7 @@
           }
         ],
         "tarjetas_equipo": []
-      }
-    ],
-    "upcoming": [
+      },
       {
         "jornada": 12,
         "codacta": "5634296",
@@ -8586,9 +8766,198 @@
         "hora": "12:00",
         "campo": "VEREDA GANAPANES 2 (HA)",
         "is_local": true,
-        "local": "A.D. UNION ADARVE",
-        "visitante": "C.D. FUENLABRADA ATLANTIS 'C'"
-      },
+        "local": "A.D. UNION ADARVE ",
+        "visitante": "C.D. FUENLABRADA ATLANTIS 'C'",
+        "goles_local": 1,
+        "goles_visitante": 3,
+        "resultado": "D",
+        "esquema": "1-4-3-3",
+        "entrenador": "MERINO SIERRA, JESUS",
+        "arbitro": "MORENO ARROYO, DAVID",
+        "titulares": [
+          {
+            "id": "27528675",
+            "dorsal": "1",
+            "nombre": "LAJOUMI FARKAL, MARAM",
+            "capitan": false,
+            "portero": true
+          },
+          {
+            "id": "24726450",
+            "dorsal": "2",
+            "nombre": "POZA HERRERO, LOLA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "24750304",
+            "dorsal": "3",
+            "nombre": "CHENG, ISABEL REDROVAN",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "24726564",
+            "dorsal": "4",
+            "nombre": "SILVERIO RUIZ, SCARLETT",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "12897419",
+            "dorsal": "6",
+            "nombre": "CASTELL MERINO, BARBARA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "27497472",
+            "dorsal": "8",
+            "nombre": "ABAD TERÁN, LAURA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "12565470",
+            "dorsal": "12",
+            "nombre": "LASTRA GUDIN, IRINA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "20521366",
+            "dorsal": "14",
+            "nombre": "MARTINEZ POVEDA, IRIA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "23064691",
+            "dorsal": "18",
+            "nombre": "ROLLAN PLAZA, NOEMI",
+            "capitan": true,
+            "portero": false
+          },
+          {
+            "id": "23026629",
+            "dorsal": "20",
+            "nombre": "MOUTAOUAKIL JARIL, SARA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "22781882",
+            "dorsal": "26",
+            "nombre": "INIESTA BEDOYA, BIBIANA",
+            "capitan": false,
+            "portero": false
+          }
+        ],
+        "suplentes": [
+          {
+            "id": "25822365",
+            "dorsal": "5",
+            "nombre": "PARIENTE EXPOSITO, IRIA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "13077651",
+            "dorsal": "7",
+            "nombre": "VILLAR LOPEZ, MARIA DEL CARMEN",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "25822936",
+            "dorsal": "11",
+            "nombre": "JARAMILLO DIAZ, LEIRE",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "23064490",
+            "dorsal": "13",
+            "nombre": "FLORES FLORES, PAULA KRISTEL",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "27497380",
+            "dorsal": "21",
+            "nombre": "DE LA CARRERA BUEY, ANA MANUELA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "27497431",
+            "dorsal": "22",
+            "nombre": "CARRASCO PLAZA, CLAUDIA",
+            "capitan": false,
+            "portero": false
+          },
+          {
+            "id": "28423331",
+            "dorsal": "23",
+            "nombre": "BENITEZ BARRETO, BIANCA",
+            "capitan": false,
+            "portero": false
+          }
+        ],
+        "goles_equipo": [
+          {
+            "id": "12565470",
+            "nombre": "LASTRA GUDIN, IRINA",
+            "minuto": "28",
+            "tipo": "100"
+          }
+        ],
+        "goles_rival": [
+          {
+            "nombre": "GARCIA ASENJO MORA, MARTA",
+            "minuto": "36",
+            "tipo": "100"
+          },
+          {
+            "nombre": "GOMEZ PABLOS, VALERIA",
+            "minuto": "61",
+            "tipo": "100"
+          },
+          {
+            "nombre": "GALINDO LAGO, DANIELA",
+            "minuto": "62",
+            "tipo": "101"
+          }
+        ],
+        "tarjetas_equipo": [
+          {
+            "id": "12897419",
+            "nombre": "CASTELL MERINO, BARBARA",
+            "minuto": "48",
+            "tipo": "amarilla"
+          },
+          {
+            "id": "23064691",
+            "nombre": "ROLLAN PLAZA, NOEMI",
+            "minuto": "48",
+            "tipo": "amarilla"
+          },
+          {
+            "id": "24726450",
+            "nombre": "POZA HERRERO, LOLA",
+            "minuto": "62",
+            "tipo": "roja"
+          },
+          {
+            "id": "25822936",
+            "nombre": "JARAMILLO DIAZ, LEIRE",
+            "minuto": "84",
+            "tipo": "roja"
+          }
+        ]
+      }
+    ],
+    "upcoming": [
       {
         "jornada": 13,
         "codacta": "5634303",
@@ -8793,17 +9162,17 @@
       {
         "pos": 2,
         "nombre": "C.D.E. MADRID CLUB DE FUTBOL FEMENINO - 2010 'B'",
-        "pts": 28,
-        "pj": 11,
-        "pg": 9,
+        "pts": 31,
+        "pj": 12,
+        "pg": 10,
         "pe": 1,
         "pp": 1,
-        "gf": 58,
+        "gf": 67,
         "gc": 8,
         "is_target": false,
         "racha": [
-          "G",
           "E",
+          "G",
           "G",
           "G",
           "G"
@@ -8831,13 +9200,13 @@
       {
         "pos": 4,
         "nombre": "C.D. MASRIVER 'B'",
-        "pts": 25,
-        "pj": 11,
-        "pg": 8,
+        "pts": 28,
+        "pj": 12,
+        "pg": 9,
         "pe": 1,
         "pp": 2,
-        "gf": 47,
-        "gc": 16,
+        "gf": 52,
+        "gc": 17,
         "is_target": false,
         "racha": [
           "G",
@@ -8888,20 +9257,20 @@
       {
         "pos": 7,
         "nombre": "CDB FUTBOL FEMENINO OLYMPIA LAS ROZAS 'B'",
-        "pts": 18,
-        "pj": 11,
-        "pg": 5,
+        "pts": 21,
+        "pj": 12,
+        "pg": 6,
         "pe": 3,
         "pp": 3,
-        "gf": 17,
+        "gf": 26,
         "gc": 15,
         "is_target": false,
         "racha": [
+          "P",
+          "P",
+          "P",
           "E",
-          "P",
-          "P",
-          "P",
-          "E"
+          "G"
         ]
       },
       {
@@ -8926,43 +9295,24 @@
       {
         "pos": 9,
         "nombre": "C.D. FUENLABRADA ATLANTIS 'C'",
-        "pts": 15,
-        "pj": 11,
-        "pg": 4,
+        "pts": 18,
+        "pj": 12,
+        "pg": 5,
         "pe": 3,
         "pp": 4,
-        "gf": 27,
-        "gc": 26,
+        "gf": 30,
+        "gc": 27,
         "is_target": false,
         "racha": [
           "E",
-          "E",
           "G",
           "G",
-          "P"
-        ]
-      },
-      {
-        "pos": 10,
-        "nombre": "C.D. GETAFE FEMENINO 'C'",
-        "pts": 13,
-        "pj": 11,
-        "pg": 4,
-        "pe": 1,
-        "pp": 6,
-        "gf": 25,
-        "gc": 26,
-        "is_target": false,
-        "racha": [
           "P",
-          "P",
-          "P",
-          "G",
           "G"
         ]
       },
       {
-        "pos": 11,
+        "pos": 10,
         "nombre": "UNION DEPORTIVA TRES CANTOS 'A'",
         "pts": 12,
         "pj": 11,
@@ -8977,6 +9327,25 @@
           "E",
           "P",
           "P",
+          "P"
+        ]
+      },
+      {
+        "pos": 11,
+        "nombre": "C.D. GETAFE FEMENINO 'C'",
+        "pts": 13,
+        "pj": 12,
+        "pg": 4,
+        "pe": 1,
+        "pp": 7,
+        "gf": 26,
+        "gc": 31,
+        "is_target": false,
+        "racha": [
+          "P",
+          "P",
+          "G",
+          "G",
           "P"
         ]
       },
@@ -9022,17 +9391,17 @@
         "pos": 14,
         "nombre": "ESC. FUT. EL OLIVO DE COSLADA",
         "pts": 3,
-        "pj": 11,
+        "pj": 12,
         "pg": 1,
         "pe": 0,
-        "pp": 10,
+        "pp": 11,
         "gf": 8,
-        "gc": 82,
+        "gc": 91,
         "is_target": false,
         "racha": [
           "P",
-          "P",
           "G",
+          "P",
           "P",
           "P"
         ]
@@ -9041,12 +9410,12 @@
         "pos": 15,
         "nombre": "A.D. UNION ADARVE",
         "pts": 3,
-        "pj": 11,
+        "pj": 12,
         "pg": 1,
         "pe": 0,
-        "pp": 10,
-        "gf": 11,
-        "gc": 54,
+        "pp": 11,
+        "gf": 12,
+        "gc": 57,
         "is_target": true,
         "racha": [
           "P",
@@ -9060,16 +9429,16 @@
         "pos": 16,
         "nombre": "A.D. ESCUELA DE FUTBOL DE CARABANCHEL 'B'",
         "pts": 2,
-        "pj": 10,
+        "pj": 11,
         "pg": 0,
         "pe": 2,
-        "pp": 8,
+        "pp": 9,
         "gf": 8,
-        "gc": 32,
+        "gc": 41,
         "is_target": false,
         "racha": [
-          "P",
           "E",
+          "P",
           "P",
           "P",
           "P"
@@ -10085,8 +10454,8 @@
         "c": "VEREDA GANAPANES 2 (HA)",
         "l": "A.D. UNION ADARVE",
         "v": "C.D. FUENLABRADA ATLANTIS 'C'",
-        "gl": null,
-        "gv": null,
+        "gl": 1,
+        "gv": 3,
         "a": "5634296"
       },
       {

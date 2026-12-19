@@ -5,6 +5,7 @@ rachas y calendarios) para Periso C.F. 'A' y A.D. Unión Adarve, y regenera
 index.html (versión pública) y opcionalmente seguimiento_rffm.html (versión privada local).
 """
 
+import datetime
 import json
 import os
 import re
@@ -233,16 +234,30 @@ def update_team(team_data, cfg):
             has_score = gc_str.isdigit() and gv_str.isdigit()
 
             existing = played_by_j.get(j)
-            needs_fetch = (existing is None and has_score) or (existing is not None and existing.get("acta_pendiente"))
+            is_past_or_today = False
+            fecha_str = (eq.get("fecha") or "").strip()
+            if fecha_str:
+                try:
+                    d_match = datetime.datetime.strptime(fecha_str, "%d-%m-%Y").date()
+                    is_past_or_today = d_match <= datetime.date.today()
+                except ValueError:
+                    pass
+
+            needs_fetch = (existing is None and (has_score or is_past_or_today)) or (existing is not None and existing.get("acta_pendiente"))
 
             if needs_fetch and codacta:
-                print(f"[{cfg['key']}] Fetching acta J{j} ({codacta})...")
+                print(f"[{cfg['key']}] Checking acta J{j} ({codacta})...")
                 game = fetch_next_data(f"https://www.rffm.es/acta-partido/{codacta}").get("game")
                 if game and str(game.get("acta_cerrada")) == "1":
                     played_by_j[j] = build_match_entry(game, j, cfg["is_periso"])
                     existing = played_by_j[j]
+                    # Also ensure allMatches reflects the closed score
+                    for am in team_data["allMatches"]:
+                        if am["j"] == j and (cfg["keyword"] in am["l"].upper() or cfg["keyword"] in am["v"].upper()):
+                            am["gl"] = existing["goles_local"]
+                            am["gv"] = existing["goles_visitante"]
 
-            if existing is None and not has_score:
+            if existing is None:
                 upcoming.append(
                     {
                         "jornada": j,
