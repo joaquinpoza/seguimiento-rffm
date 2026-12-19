@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "RFFM Auto-Updater"
           git config user.email "actions@github.com"
-          git add data/unified_teams.json index.html
+          git add data/unified_teams.json index.html periso/index.html
           if ! git diff --cached --quiet; then
             git commit -m "Actualización automática RFFM ($(date +'%Y-%m-%d'))"
             git push

@@ -14,6 +14,7 @@ import urllib.request
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_PATH = os.path.join(BASE_DIR, "data", "unified_teams.json")
 PUBLIC_HTML = os.path.join(BASE_DIR, "index.html")
+PERISO_ONLY_HTML = os.path.join(BASE_DIR, "periso", "index.html")
 PRIVATE_HTML = os.path.join(BASE_DIR, "seguimiento_rffm.html")
 
 TEAMS_CFG = [
@@ -303,6 +304,7 @@ def main():
     print(f"Saved {DATA_PATH}")
 
     inject_teams_into_html(PUBLIC_HTML, unified)
+    inject_teams_into_html(PERISO_ONLY_HTML, {"periso": unified["periso"]})
     if not public_only and os.path.exists(PRIVATE_HTML):
         inject_teams_into_html(PRIVATE_HTML, unified)
 
